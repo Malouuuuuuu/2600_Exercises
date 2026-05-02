@@ -1,0 +1,11 @@
+##  GOAL
+        Trouver le token de connexion d'un bot discord
+
+##  ENQUÊTE
+        https://x.com/tbone2600
+            Lien sur le profil X : https://github.com/tbone-2600
+                https://github.com/tbone-2600/bot/blob/main/index.js
+                    2600{process.env.BOT_TOKEN} ?
+                        nop
+                https://github.com/tbone-2600/bot/blob/main/index.js#L16
+        
